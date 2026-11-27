@@ -159,7 +159,7 @@ const ScoreDisplay: React.FC<{
           💎 Trois d'un Coup
         </h1>
         <div className="text-center text-[10px] text-white/50 font-medium tracking-widest uppercase mt-1">
-          Par Hylst
+          Par Geoffroy Streit (Hylst) avec l'aide d'une IA
         </div>
       </div>
 
@@ -321,7 +321,7 @@ const StartScreen: React.FC<{ onStart: () => void }> = ({ onStart }) => (
         Trois d'un Coup
       </h1>
       <div className="text-white/60 text-sm tracking-[0.3em] uppercase mb-8 font-medium">
-        Par Hylst
+        Par Geoffroy Streit (Hylst) avec l'aide d'une IA
       </div>
       <p className="text-white/80 mb-8 leading-relaxed">
         Échangez les gemmes pour aligner 3 pièces ou plus.<br />
@@ -600,7 +600,7 @@ export default function App() {
 
         {/* Crédit discret */}
         <div className="mt-3 text-white/30 text-[10px] tracking-widest uppercase">
-          Créé par Hylst
+          Créé par Geoffroy Streit (Hylst) avec l'aide d'une IA
         </div>
       </div>
 

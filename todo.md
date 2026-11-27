@@ -65,3 +65,7 @@ centrale.
   assignée nulle part dans le code (seuls `'idle'`, `'swapping'`, `'matching'` et
   `'falling'` sont réellement utilisés). Valeurs de type mortes, sans effet observable :
   pas corrigé.
+
+## Audit du 27/11/2026
+
+- [ ] Ajouter des commandes clavier (flèches et Entrée) ou documenter l'absence.
