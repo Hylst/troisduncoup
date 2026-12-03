@@ -205,6 +205,9 @@ const ScoreDisplay: React.FC<{
       {/* Contrôles audio */}
       <div className="absolute top-2 left-2 flex gap-1.5">
         <button
+          type="button"
+          aria-label={musicOn ? 'Couper la musique' : 'Activer la musique'}
+          aria-pressed={musicOn}
           onClick={onToggleMusic}
           className="w-9 h-9 rounded-full bg-white/10 backdrop-blur-md border border-white/20 hover:bg-white/20 transition-all flex items-center justify-center text-base hover:scale-110 active:scale-95"
           title={musicOn ? 'Couper la musique' : 'Activer la musique'}
@@ -212,6 +215,9 @@ const ScoreDisplay: React.FC<{
           {musicOn ? '🎵' : '🔇'}
         </button>
         <button
+          type="button"
+          aria-label={sfxOn ? 'Couper les sons' : 'Activer les sons'}
+          aria-pressed={sfxOn}
           onClick={onToggleSfx}
           className="w-9 h-9 rounded-full bg-white/10 backdrop-blur-md border border-white/20 hover:bg-white/20 transition-all flex items-center justify-center text-base hover:scale-110 active:scale-95"
           title={sfxOn ? 'Couper les sons' : 'Activer les sons'}
