@@ -161,6 +161,9 @@ const ScoreDisplay: React.FC<{
         <div className="text-center text-[10px] text-white/50 font-medium tracking-widest uppercase mt-1">
           Par Geoffroy Streit (Hylst) avec l'aide d'une IA
         </div>
+        <div className="text-center text-[10px] text-white/50 font-medium tracking-wide">
+          Graphismes générés par IA
+        </div>
       </div>
 
       <div className="flex flex-wrap justify-center gap-2 md:gap-3">
@@ -326,8 +329,11 @@ const StartScreen: React.FC<{ onStart: () => void }> = ({ onStart }) => (
       <h1 className="text-6xl font-black bg-gradient-to-r from-pink-400 via-purple-400 to-cyan-400 bg-clip-text text-transparent mb-3 animate-title-glow">
         Trois d'un Coup
       </h1>
-      <div className="text-white/60 text-sm tracking-[0.3em] uppercase mb-8 font-medium">
+      <div className="text-white/60 text-sm tracking-[0.3em] uppercase mb-2 font-medium">
         Par Geoffroy Streit (Hylst) avec l'aide d'une IA
+      </div>
+      <div className="text-white/60 text-xs mb-8 tracking-wide">
+        Graphismes générés par IA
       </div>
       <p className="text-white/80 mb-8 leading-relaxed">
         Échangez les gemmes pour aligner 3 pièces ou plus.<br />
